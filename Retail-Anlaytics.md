@@ -36,6 +36,8 @@ Retail Analytics
    Demand Supply analysis
    
    Identify new location
+   
+   Store footfall - number of employees ratio
 
 
 
