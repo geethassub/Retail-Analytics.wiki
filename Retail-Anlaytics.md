@@ -1,25 +1,37 @@
 Retail Analytics
 
 ###  Product Insight :
-   Market Basket Analysis:
-    Identify best possible mix of frequently bought items
-    Cross Selling – Selling additional products to existing customers.
-    Up Sell – Sell high value items to the customers.
-    Negative Association – Predicting items that wouldn’t be bought together.
+   Market Basket Analysis
+
+     Identify best possible mix of frequently bought items
+
+     Cross Selling – Selling additional products to existing customers.
+    
+     Up Sell – Sell high value items to the customers.
+    
+     Negative Association – Predicting items that wouldn’t be bought together.
 
 ### Sales Insight
    Compare sales at multiple locations - by month/category/customer/
+   
    Identify the trend in sales
+
    Do what if analysis between locations
+
    Do Forecasting for sales - seasonal/trend
 
 ### Location Insight
    Compare the sales made at different locations - by month/category/customer
+
    Compare category-wise details on sales made at different locations.
+
    Demand Supply analysis
+   
+   Identify new location
 
 ### Price Optimisation
     segment customers to define the response to changes in prices
+
     Identify the impact of change in prices at different locations
 
 
