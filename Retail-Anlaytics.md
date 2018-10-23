@@ -1,6 +1,7 @@
 Retail Analytics
 
 ###  Product Insight :
+
    Market Basket Analysis
 
      Identify best possible mix of frequently bought items
@@ -11,7 +12,10 @@ Retail Analytics
     
      Negative Association – Predicting items that wouldn’t be bought together.
 
+     Product and customer relationship/analysis
+
 ### Sales Insight
+
    Compare sales at multiple locations - by month/category/customer/
    
    Identify the trend in sales
@@ -20,7 +24,11 @@ Retail Analytics
 
    Do Forecasting for sales - seasonal/trend
 
+   Products sold and revenue generated analysis
+
+
 ### Location Insight
+
    Compare the sales made at different locations - by month/category/customer
 
    Compare category-wise details on sales made at different locations.
@@ -29,13 +37,22 @@ Retail Analytics
    
    Identify new location
 
+
+
 ### Price Optimisation
+
     segment customers to define the response to changes in prices
 
     Identify the impact of change in prices at different locations
 
 
 
+Fields(details) - 
+Transaction  
+Product 
+location 
+Customer
+Stock (warehouse)
 
 
 
