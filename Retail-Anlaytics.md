@@ -2,7 +2,7 @@ Retail Analytics
 
 ###  Product Insight :
 
-   Market Basket Analysis
+     Market Basket Analysis
 
      Identify best possible mix of frequently bought items
 
@@ -12,7 +12,7 @@ Retail Analytics
     
      Negative Association – Predicting items that wouldn’t be bought together.
 
-     Product and customer relationship/analysis
+     Product and customer relationship/analysis - Frequency and Value
 
 ### Sales Insight
 
