@@ -4,34 +4,35 @@ Retail Analytics
 
      Market Basket Analysis
 
-     Identify best possible mix of frequently bought items
+     Identify best possible mix of frequently bought items - **Done**
 
-     Cross Selling – Selling additional products to existing customers.
+     Cross Selling – Selling additional products to existing customers - **Done**
     
      Up Sell – Sell high value items to the customers.
     
-     Negative Association – Predicting items that wouldn’t be bought together.
+     Negative Association – Predicting items that wouldn’t be bought together. - **Code throws error**
 
      Product and customer relationship/analysis - Frequency and Value
 
 ### Sales Insight
 
-   Compare sales at multiple locations - by month/category/customer/
+   Compare sales at multiple locations - by month/category/customer/ - **Done**
    
-   Identify the trend in sales
+   Identify the trend in sales 
 
    Do what if analysis between locations
 
    Do Forecasting for sales - seasonal/trend
 
-   Products sold and revenue generated analysis
+   Products sold and revenue generated analysis - 
 
 
 ### Location Insight
 
-   Compare the sales made at different locations - by month/category/customer
+   Compare the sales made at different locations - by month/category/customer - **Done**
 
-   Compare category-wise details on sales made at different locations.
+   Compare category-wise details on sales made at different locations. - **Done**
+
 
    Demand Supply analysis
    
