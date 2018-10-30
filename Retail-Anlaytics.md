@@ -1,19 +1,18 @@
 Retail Analytics
 
 ### Product Insight 
+   Market Basket Analysis
 
-     Market Basket Analysis
+   Identify best possible mix of frequently bought item- **Done**
 
-     Identify best possible mix of frequently bought item- **Done**
-
-     Cross Selling – Selling additional products to existing customers - **Done**
+   Cross Selling – Selling additional products to existing customers - **Done**
     
-     Up Sell – Sell high value items to the customers.
+   Up Sell – Sell high value items to the customers.
     
-     Negative Association – Predicting items that wouldn’t be bought together. 
+   Negative Association – Predicting items that wouldn’t be bought together. 
      - **Code throws error**
 
-     Product and customer relationship/analysis - Frequency and Value
+   Product and customer relationship/analysis - Frequency and Value
 
 ### Sales Insight
 
