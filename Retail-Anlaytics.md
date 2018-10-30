@@ -4,7 +4,7 @@ Retail Analytics
 
      Market Basket Analysis
 
-     Identify best possible mix of frequently bought items - **Done**
+     Identify best possible mix of frequently bought item-
 
      Cross Selling – Selling additional products to existing customers - **Done**
     
