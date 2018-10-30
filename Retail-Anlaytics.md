@@ -10,7 +10,8 @@ Retail Analytics
     
      Up Sell – Sell high value items to the customers.
     
-     Negative Association – Predicting items that wouldn’t be bought together. - **Code throws error**
+     Negative Association – Predicting items that wouldn’t be bought together. 
+     - **Code throws error**
 
      Product and customer relationship/analysis - Frequency and Value
 
