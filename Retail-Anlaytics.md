@@ -1,6 +1,6 @@
 Retail Analytics
 
-###  Product Insight 
+### Product Insight 
 
      Market Basket Analysis
 
