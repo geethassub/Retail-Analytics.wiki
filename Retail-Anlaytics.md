@@ -1,10 +1,10 @@
 Retail Analytics
 
-###  Product Insight :
+###  Product Insight 
 
      Market Basket Analysis
 
-     Identify best possible mix of frequently bought item-
+     Identify best possible mix of frequently bought item- **Done**
 
      Cross Selling – Selling additional products to existing customers - **Done**
     
@@ -18,13 +18,13 @@ Retail Analytics
 
    Compare sales at multiple locations - by month/category/customer/ - **Done**
    
-   Identify the trend in sales 
+   Identify the trend in sales - **Done**
 
    Do what if analysis between locations
 
    Do Forecasting for sales - seasonal/trend
 
-   Products sold and revenue generated analysis - 
+   Products sold and revenue generated analysis - **Done**
 
 
 ### Location Insight
