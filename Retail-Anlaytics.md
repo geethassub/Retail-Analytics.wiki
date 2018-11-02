@@ -65,6 +65,10 @@ Stock (warehouse)
 ### Inventory Management:
    Stock and supply chains are deeply analyzed.
    Detect patterns and Correlation among the different elements and supply chains.
+   What is the maximum and minimum level of stocks you need?
+   CATEGORIZE YOUR INVENTORY - Aitems. B items, C items
+ 
+
 
 ### Customer Sentiment Analysis:
    Acts as a basis for Customer Improvement.
