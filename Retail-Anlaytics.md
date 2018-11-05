@@ -44,21 +44,21 @@ Retail Analytics
 
 ### Price Optimisation
 
-    segment customers to define the response to changes in prices
+   segment customers to define the response to changes in prices
 
-    Identify the impact of change in prices at different locations
+   Identify the impact of change in prices at different locations
 
 ### What if Analysis
 
-    Cross Sell Extension - products going together - impact on price and margin
+   Cross Sell Extension - products going together - impact on price and margin
  
-    City wise - targeted sales/promotional offers
+   City wise - targeted sales/promotional offers
 
-    Classifier - Transaction (trend of people who purchase in a store) - Family or Individual(male/female/kid) - storewise promotion.
+   Classifier - Transaction (trend of people who purchase in a store) - Family or Individual(male/female/kid) - storewise promotion.
 
-    Signange
+   Signange
 
-    Item visibility(Mileage) - Store,pdt,visibility - Impact on sales based on revamping the shop - forecast for sale based on the store revamp
+   Item visibility(Mileage) - Store,pdt,visibility - Impact on sales based on revamping the shop - forecast for sale based on the store revamp
    
 
 
