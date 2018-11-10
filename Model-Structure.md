@@ -13,4 +13,9 @@
    Market basket Analysis
 
    What if Analysis
+   1. Classifier for whole company
+   2. Classifier by month
+   3. Classifier by state
+   4. Classifier b Product and state
+   5. Impact on margin due to cross sell implementation
 
